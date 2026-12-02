@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/daireaux/acts",
+ "path": "argentina/buenos-aires/daireaux/acts",
+ "acts": 201,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Daireaux (SIBOM)",
+ "name": "Daireaux",
+ "code": "AR-B-DAIREAUX",
+ "language": "es",
+ "coverage": "201 acts, 201 dated versions from 2017-12-23 to 2026-08-05; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-12-23",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Daireaux (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
